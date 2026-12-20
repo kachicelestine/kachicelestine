@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="380" viewBox="0 0 1280 380" role="img" aria-labelledby="title desc">
+  <title id="title">Releasing an escrow milestone</title>
+  <desc id="desc">A release request carries an idempotency key. One database transaction checks the current state and stops if the milestone is already released, appends entries to the ledger, and marks the milestone released. A queue-backed payout worker, safe to retry, then pays the pro.</desc>
+  <rect x="0.5" y="0.5" width="1279" height="379" rx="19.5" fill="#fafaf8" stroke="#000000" stroke-opacity="0.08"/>
+
+  <rect x="32" y="124" width="272" height="144" rx="14" fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="0.12"/>
+  <text x="60" y="182" font-family="Inter, 'Segoe UI Variable Text', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="600" fill="#18181b">Release request</text>
+  <text x="60" y="216" font-family="Inter, 'Segoe UI Variable Text', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#52525b">carries an</text>
+  <text x="60" y="241" font-family="Inter, 'Segoe UI Variable Text', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#52525b">idempotency key</text>
+
+  <circle cx="310" cy="196" r="4" fill="#4f46e5"/>
+  <path d="M318 196H374M366 190L374 196L366 202" fill="none" stroke="#000000" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="384" y="40" width="536" height="300" rx="16" fill="#6366f1" fill-opacity="0.05" stroke="#4f46e5" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <text x="412" y="86" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="600" letter-spacing="1.6" fill="#4f46e5">ONE DATABASE TRANSACTION</text>
+  <g>
+    <circle cx="428" cy="136" r="15" fill="none" stroke="#000000" stroke-opacity="0.2" stroke-width="1.5"/>
+    <text x="428" y="142" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#52525b">1</text>
+    <text x="460" y="143" font-family="Inter, 'Segoe UI Variable Text', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="500" fill="#18181b">Check the current state</text>
+    <text x="460" y="170" font-family="Inter, 'Segoe UI Variable Text', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#52525b">stop if it’s already released</text>
+    <circle cx="428" cy="225" r="15" fill="none" stroke="#000000" stroke-opacity="0.2" stroke-width="1.5"/>
+    <text x="428" y="231" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#52525b">2</text>
+    <text x="460" y="232" font-family="Inter, 'Segoe UI Variable Text', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="500" fill="#18181b">Append entries to the ledger</text>
+    <circle cx="428" cy="288" r="15" fill="none" stroke="#000000" stroke-opacity="0.2" stroke-width="1.5"/>
+    <text x="428" y="294" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#52525b">3</text>
+    <text x="460" y="295" font-family="Inter, 'Segoe UI Variable Text', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="500" fill="#18181b">Mark the milestone released</text>
+  </g>
+
+  <circle cx="926" cy="196" r="4" fill="#4f46e5"/>
+  <path d="M934 196H990M982 190L990 196L982 202" fill="none" stroke="#000000" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="1000" y="124" width="248" height="144" rx="14" fill="#6366f1" fill-opacity="0.09" stroke="#4f46e5" stroke-opacity="0.4"/>
+  <text x="1028" y="182" font-family="Inter, 'Segoe UI Variable Text', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="600" fill="#18181b">Payout worker</text>
+  <text x="1028" y="216" font-family="Inter, 'Segoe UI Variable Text', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#52525b">queue-backed,</text>
+  <text x="1028" y="241" font-family="Inter, 'Segoe UI Variable Text', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#52525b">safe to retry</text>
+</svg>

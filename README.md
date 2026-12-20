@@ -20,15 +20,10 @@ I build products end to end, from the data model to the deploy pipeline. I care 
 
 Each milestone is a state machine backed by an append-only ledger, not a balance column. A release carries an idempotency key and runs in one database transaction, so a double-click, a retried webhook or two admins acting at once all end in a single payout. Tests fire concurrent releases at one milestone and assert exactly one.
 
-```mermaid
-flowchart LR
-  R["Release request<br/>carries an idempotency key"] --> T
-  subgraph T["One database transaction"]
-    direction TB
-    S1["Check the current state<br/>stop if already released"] --> S2["Append ledger entries"] --> S3["Mark the milestone released"]
-  end
-  T --> W["Payout worker<br/>queue-backed, safe to retry"]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/release-dark.svg">
+  <img alt="Releasing a milestone: a release request carries an idempotency key. One database transaction checks the current state and stops if it's already released, appends entries to the ledger, and marks the milestone released. A queue-backed payout worker, safe to retry, then pays out." src="./assets/release-light.svg" width="100%">
+</picture>
 
 [Read the case study →](https://kachicelestine.com/work/proworkman)
 
