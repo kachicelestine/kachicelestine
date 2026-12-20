@@ -5,11 +5,11 @@
 
 I build products end to end, from the data model to the deploy pipeline. I care most about the parts that have to be right: money that moves exactly once, AI features that keep working when a model doesn't, and a delivery process that makes the safe change the fast one.
 
-**[kachicelestine.com](https://kachicelestine.com)** · [LinkedIn](https://www.linkedin.com/in/gabrielcelestine/) · [kachicelestine2@gmail.com](mailto:kachicelestine2@gmail.com) · Open to senior full-stack roles, remote or relocation
+**[kachicelestine.com](https://www.kachicelestine.com)** · [LinkedIn](https://www.linkedin.com/in/gabrielcelestine/) · [kachicelestine2@gmail.com](mailto:kachicelestine2@gmail.com) · Open to senior full-stack roles, remote or relocation
 
 ## Now
 
-- **[ProWorkMan](https://www.proworkman.com)**, tech lead. A marketplace for ID-checked pros where every job is paid through escrow. I lead the architecture, built the payments infrastructure and mentor two engineers.
+- **[ProWorkMan](https://www.proworkman.com)**, senior software engineer and tech lead. A marketplace for ID-checked pros where every job is paid through escrow. I lead the architecture, built the payments infrastructure and mentor two engineers.
 - **[Cver AI](https://cverai.com)**, senior software engineer. An AI career platform for skilled immigrants with 10k+ monthly active users. I built the engineering foundation and led a team of five.
 
 ## Selected work
@@ -25,7 +25,7 @@ Each milestone is a state machine backed by an append-only ledger, not a balance
   <img alt="Releasing a milestone: a release request carries an idempotency key. One database transaction checks the current state and stops if it's already released, appends entries to the ledger, and marks the milestone released. A queue-backed payout worker, safe to retry, then pays out." src="./assets/release-light.svg" width="100%">
 </picture>
 
-[Read the case study →](https://kachicelestine.com/work/proworkman)
+[Read the case study →](https://www.kachicelestine.com/work/proworkman)
 
 ### LLM generation that survives a provider outage
 
@@ -33,7 +33,7 @@ Each milestone is a state machine backed by an append-only ledger, not a balance
 
 Generation runs through one pipeline across two providers, with exponential backoff and circuit breakers, so a failing provider is cut off instead of failing the user's request. Output streams to the browser over SSE, and long-running work goes to Kafka-backed workers, off the request path. Content-generation failures fell from 8% to under 0.5%.
 
-[Read the case study →](https://kachicelestine.com/work/cver-ai)
+[Read the case study →](https://www.kachicelestine.com/work/cver-ai)
 
 ### AI search that can't break search
 
@@ -60,6 +60,6 @@ TypeScript · Node.js · React · Next.js · PostgreSQL · AWS (ECS, S3, queues)
 
 ## In public
 
-- **[Motion Lab](https://github.com/kachi-celestine/animation-and-motion)**: the web animation stack, branch by branch, in 112 runnable demos, from CSS and WAAPI to Canvas, WebGL and WebGPU.
+- **[Motion Lab](https://github.com/kachicelestine/animation-and-motion)**: the web animation stack, branch by branch, in 112 runnable demos, from CSS and WAAPI to Canvas, WebGL and WebGPU.
 
-Most of my production work lives in private company repositories. The [case studies](https://kachicelestine.com/#work) cover the architecture and the decisions behind it, and I'm glad to go deeper on any of it.
+Most of my production work lives in private company repositories. The [case studies](https://www.kachicelestine.com/#work) cover the architecture and the decisions behind it, and I'm glad to go deeper on any of it.
