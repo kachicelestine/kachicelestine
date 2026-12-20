@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">Kachi Celestine</title>
+  <desc id="desc">Senior software engineer: payments and AI platforms. Lagos, Nigeria, UTC+1. kachicelestine.com</desc>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#000000" stroke-opacity="0.055"/>
+    </pattern>
+    <radialGradient id="fade" cx="0.32" cy="0.45" r="0.7">
+      <stop offset="0" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="gridMask"><rect width="1280" height="320" fill="url(#fade)"/></mask>
+    <radialGradient id="glowA" cx="0.86" cy="0.05" r="0.5">
+      <stop offset="0" stop-color="#6366f1" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.55" cy="1.15" r="0.45">
+      <stop offset="0" stop-color="#fb923c" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#fb923c" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect width="1280" height="320" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="320" fill="#fafaf8"/>
+    <rect width="1280" height="320" fill="url(#glowA)"/>
+    <rect width="1280" height="320" fill="url(#glowB)"/>
+    <rect width="1280" height="320" fill="url(#grid)" mask="url(#gridMask)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="1279" height="319" rx="19.5" fill="none" stroke="#000000" stroke-opacity="0.08"/>
+
+  <circle cx="70" cy="73" r="4.5" fill="#16a34a"/>
+  <text x="84" y="78" font-family="Inter, 'Segoe UI Variable Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="500" fill="#71717a">Open to senior full-stack roles</text>
+
+  <text x="64" y="166" font-family="Inter, 'Segoe UI Variable Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="72" font-weight="700" letter-spacing="-2.5" fill="#0a0a0a">Kachi Celestine</text>
+  <text x="66" y="214" font-family="Inter, 'Segoe UI Variable Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="27" letter-spacing="-0.3"><tspan font-weight="600" fill="#27272a">Senior software engineer</tspan><tspan fill="#71717a"> · payments and AI platforms</tspan></text>
+  <text x="66" y="262" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#71717a">Lagos, Nigeria · UTC+1 · kachicelestine.com</text>
+
+  <g>
+    <rect x="1004" y="58" width="180" height="34" rx="17" fill="#ffffff" fill-opacity="0.9" stroke="#000000" stroke-opacity="0.1"/><text x="1094" y="80" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#52525b">funded</text><path d="M1094 97V113M1090 108L1094 113L1098 108" fill="none" stroke="#000000" stroke-opacity="0.25" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="1004" y="118" width="180" height="34" rx="17" fill="#ffffff" fill-opacity="0.9" stroke="#000000" stroke-opacity="0.1"/><text x="1094" y="140" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#52525b">submitted</text><path d="M1094 157V173M1090 168L1094 173L1098 168" fill="none" stroke="#000000" stroke-opacity="0.25" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="1004" y="178" width="180" height="34" rx="17" fill="#ffffff" fill-opacity="0.9" stroke="#000000" stroke-opacity="0.1"/><text x="1094" y="200" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#52525b">approved</text><path d="M1094 217V233M1090 228L1094 233L1098 228" fill="none" stroke="#000000" stroke-opacity="0.25" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="1004" y="238" width="180" height="34" rx="17" fill="#16a34a" fill-opacity="0.08" stroke="#16a34a" stroke-opacity="0.4"/><text x="1094" y="260" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#15803d">released</text>
+  </g>
+</svg>
