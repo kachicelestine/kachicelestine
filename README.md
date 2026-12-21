@@ -56,10 +56,12 @@ React UI for a dashboard serving 100k+ merchants: multi-currency wallets, FX con
 
 ## Tools I reach for
 
-TypeScript · Node.js · React · Next.js · PostgreSQL · AWS (ECS, S3, queues) · Kafka · Anthropic and OpenAI APIs · GitHub Actions · Vitest · Playwright
+TypeScript · Node.js · Go · React · Next.js · PostgreSQL · AWS (ECS, S3, queues) · Kafka · Anthropic and OpenAI APIs · GitHub Actions · Vitest · Playwright
 
 ## In public
 
+- **[task-scheduler-go](https://github.com/kachicelestine/task-scheduler-go)**: a distributed task scheduler in Go on PostgreSQL, with leader election, leases, fencing tokens, retries and a dead-letter queue. A chaos test kills and pauses leaders and workers, then checks every guarantee from the data. The benchmarks traced the throughput ceiling to PostgreSQL's `NOTIFY` commit lock, not the disk, and the fix roughly doubled it.
+- **[Lychee](https://github.com/kachicelestine/lychee)**: a social-commerce marketplace on Next.js 16 and PostgreSQL, in 16 bounded contexts. Stablecoin checkout with escrow on a double-entry ledger, where every money movement is keyed to its cause and posts once. Concurrency tests against real Postgres found a payout double-spend, now fixed.
 - **[Motion Lab](https://github.com/kachicelestine/animation-and-motion)**: the web animation stack, branch by branch, in 112 runnable demos, from CSS and WAAPI to Canvas, WebGL and WebGPU.
 
 Most of my production work lives in private company repositories. The [case studies](https://www.kachicelestine.com/#work) cover the architecture and the decisions behind it, and I'm glad to go deeper on any of it.
