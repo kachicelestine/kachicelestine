@@ -5,7 +5,7 @@
 
 I build products end to end, from the data model to the deploy pipeline. I care most about the parts that have to be right: money that moves exactly once, AI features that keep working when a model doesn't, and a delivery process that makes the safe change the fast one.
 
-**[kachicelestine.com](https://www.kachicelestine.com)** · [LinkedIn](https://www.linkedin.com/in/gabrielcelestine/) · [kachicelestine2@gmail.com](mailto:kachicelestine2@gmail.com) · Open to senior full-stack roles, remote or relocation
+**[kachicelestine.com](https://www.kachicelestine.com)** · [LinkedIn](https://www.linkedin.com/in/kachicelestine/) · [kachicelestine2@gmail.com](mailto:kachicelestine2@gmail.com) · Open to senior full-stack roles, remote or relocation
 
 ## Now
 
